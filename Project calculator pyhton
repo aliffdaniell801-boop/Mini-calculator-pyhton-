@@ -1,0 +1,29 @@
+print("====Mini Calculator====")
+
+while True:
+
+    num1 = int(input("Nombor 1 :"))
+    num2 = int(input("Nombor 2 :"))
+    operator = input("operasi ( +, -, *, /) :")
+
+    if operator == "+" :
+        print("answer :" , num1 + num2)
+    
+    elif operator == "-" :
+        print("answer :" , num1 - num2)
+    
+    elif operator == "*" :
+        print("answer :" , num1 * num2)
+     
+    elif operator == "/" :
+       print("answer :" , num1 / num2)
+    
+    else:
+       print("wrong operator !")
+
+
+    ulang = input("want calculate again? (y/n)")
+
+    if ulang == "n":
+       print(" thanks you for using calculator rawrr")
+       break
